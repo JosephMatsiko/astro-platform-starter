@@ -1,8 +1,12 @@
-# Tourism & Hospitality: A Deep Dive
+[Index](./README.md) · Next: [01 — Foundations →](./01-foundations.md)
+
+# 00 — Executive Briefing
 
 *A structural primer on how the sector works — its definitions, scale, value chain, unit economics, distribution, labour model, and the forces reshaping it.*
 
 **Compiled August 2026.** Figures are dated and attributed inline. Where sources disagree, the disagreement is shown rather than resolved silently. A full source list appears at the end.
+
+> **This document is self-contained and reads in about 30 minutes.** It covers the whole sector at altitude. For the full treatment — history, aviation and surface transport, hotel real estate, revenue management, loyalty economics, every accommodation and F&B segment, theme parks and gaming, the niche verticals, the technology stack, region-by-region worldwide coverage, the competitive landscape, a glossary and a research toolkit — see [parts 01–20 in the index](./README.md).
 
 ---
 
